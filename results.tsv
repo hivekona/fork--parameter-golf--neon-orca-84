@@ -3,3 +3,4 @@ commit	val_bpb	artifact_bytes	status	description
 2dca2b2	1.13798	16273422	discard	11L XSA4 EMA int5-MLP 5%prune bigram128 warmdown2500 INVALID
 0116458	1.13909	16122900	discard	11L XSA4 EMA int5-MLP 8%prune bigram128 INVALID
 c79bae9	1.14116	16094019	discard	11L XSA4 EMA int5-MLP 10%prune bigram96 TTT INVALID
+4bc3910	1.14239	15972011	keep	11L XSA4 EMA TTT int5-MLP int8-tok 8%prune bigram128 VALID
