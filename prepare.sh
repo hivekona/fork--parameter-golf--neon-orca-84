@@ -4,8 +4,7 @@ set -euo pipefail
 
 cd "$(dirname "$0")"
 
-echo "Installing pip dependencies..."
-uv pip install -r requirements.txt
+echo "Dependencies already installed, skipping pip install..."
 
 echo "Downloading FineWeb dataset (80 train shards + validation)..."
 python3 data/cached_challenge_fineweb.py --variant sp1024 --train-shards 80
